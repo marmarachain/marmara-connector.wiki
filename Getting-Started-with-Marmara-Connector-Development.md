@@ -1,11 +1,12 @@
 ## Preparing the Development Environment
 
-### Installation requirements
+### Prerequisites
 
-Install the dependencies and dev dependencies
+- PYTHON3
+- PyQt5
+- QT Designer
 
-- PYTHON3 required
-
+### Linux
 
 PYQT5 and Designer Installation
 ```sh
