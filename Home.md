@@ -10,14 +10,9 @@ Welcome to the marmara-connector wiki!
 * [How to add Multiple Languages to Marmara Connector?](How-to-add-a-language-to-Marmara-Connector)
 * Developer Documentation
   * [Getting Started with Marmara Connector Development](Getting-Started-with-Marmara-Connector-Development)
-    * Preparing the development environment
   * [Using QT Designer to build Marmara Connector Front End](Using-QT-Designer-to-build-Marmara-Connector-Front-End)
-  * [Marmara Connector Software Architecture]
-  * Multi-language Structure of Marmara Connector 
-  *  
-  * Packaging Guide for Marmara Connector for different OS
-     * Guidelines for Linux Packaging
-     * Guidelines for Windows Packaging
-     * Guidelines for MAC Packaging
+  * [Marmara Connector Software Architecture](Marmara-Connector-Software-Architecture)
+  * [Multi-language Structure of Marmara Connector](Multi-language-Structure-of-Marmara-Connector)
+  * [Packaging Guide for Marmara Connector for different OS](Packaging-Guide-for-Marmara-Connector-for-different-OS)
 * [License](License-Details)
 * [Important Notice](Important-Notice-to-Users)
