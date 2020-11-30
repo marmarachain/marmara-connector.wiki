@@ -7,13 +7,14 @@ Welcome to the marmara-connector wiki!
   * [Installing Marmara Connector from Releases](Install-Marmara-Connector-from-Releases)
 * [Getting Started with Marmara Connector](Getting-Started-with-Marmara-Connector)
 * [How to make Marmara Credit Loops on Marmara Connector?](How-to-make-Marmara-Credit-Loops-on-Marmara-Connector?)
+* [How to add Multiple Languages to Marmara Connector?](How-to-add-a-language-to-Marmara-Connector)
 * Developer Documentation
   * [Getting Started with Marmara Connector Development](Getting-Started-with-Marmara-Connector-Development)
     * Preparing the development environment
-  * Using QT Designer to build Marmara Connector Front End
-  * Marmara Connector Software Architecture
+  * [Using QT Designer to build Marmara Connector Front End](Using-QT-Designer-to-build-Marmara-Connector-Front-End)
+  * [Marmara Connector Software Architecture]
   * Multi-language Structure of Marmara Connector 
-  * Dressing up Marmara Connector with Multiple Languages 
+  *  
   * Packaging Guide for Marmara Connector for different OS
      * Guidelines for Linux Packaging
      * Guidelines for Windows Packaging
