@@ -1,4 +1,4 @@
-# For executable file
+### For executable file
 
 Open terminal in file of project. I mean where there is src.
 
@@ -10,4 +10,11 @@ fbs run
 ```sh
 fbs freeze
 ```
+
+ 
+ ### Sources
+ 
+ * https://github.com/mherrmann/fbs-tutorial
+ * https://www.learnpyqt.com/tutorials/packaging-pyqt5-apps-fbs/
+
  
