@@ -1,8 +1,3 @@
-## Prerequisites
-- QT Designer 5
-
-================
-
 If you want to improve/change the design, open the **"gui_designer.ui"** file with QT Designer.
 
 The desired development can be made from the opened QT Designer screen.
