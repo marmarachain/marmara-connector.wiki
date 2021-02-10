@@ -1,4 +1,4 @@
-If you want to improve/change the design, open the **"gui_designer.ui"** file with QT Designer.
+Having installed Qt Designer, launch the application and  open the **"guidesigner.ui"** file in case you want to improve/change the design. 
 
 The desired development can be made from the opened QT Designer screen.
 
