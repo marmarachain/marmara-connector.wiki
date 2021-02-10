@@ -9,11 +9,11 @@ Convert code ui to python:
 pyuic5 -x guiDesigner.ui -o guiDesign.py
 ```
 
-Then a python file named **"guiDesign.py"** created.
+Then, a python file named **"guiDesign.py"** would be created.
 
-Open the **mainApp.py** file with pycharm.
+Open the **mainApp.py** file with any IDE of your choice.
 
-In the **mainApp.py** file, the file named **"guiDesign.py"** is import. **"Ui_MainWindow"** is extend to the class.
+In the **mainApp.py** file, the file named **"guiDesign.py"** is imported. **"Ui_MainWindow"** is extend to the class.
 
     from guiDesign import Ui_MainWindow  # Import
     
