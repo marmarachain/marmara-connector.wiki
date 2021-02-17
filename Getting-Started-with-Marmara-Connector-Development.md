@@ -17,7 +17,7 @@ sudo apt-get upgrade
 
 Install tools required to build dependencies:
 ```sh
-sudo apt install git python3-pip python3-venv
+sudo apt install git python3 python3-pip python3-venv
 ```
 Clone the repository to a desired location on the local machine:
 
@@ -39,7 +39,7 @@ To work with a virtual environment on the project, issue the following commands 
 python3 -m venv venv
 source venv/bin/activate
 pip install pip==21.0.1
-pip install -r requirement-libs-version
+pip install -r requirement
 ```
 
 In order to run the project, run ```mainApp.py``` under /src/main/python/ directory:
