@@ -85,11 +85,16 @@ Check the python version:
 
 The free version of fbs only supports Python 3.5 and 3.6. So, make sure to switch to pyhon 3.6 for fbs packaging. For this refer to the resource provided in [1](https://medium.com/swlh/how-to-set-up-a-virtual-environment-with-a-different-python-version-on-windows-10-9900eb0acf9a).
 
+Place the .dll files under `C:\Windows\System32` folder.
+
 Create a virtual environment in the current directory:
 
 `python36 -m venv venv`
+
 Activate the virtual environment:
+
 `call venv\scripts\activate.bat`
+
 Continue the following steps while the virtual environment is active:
 
 Install the following libraries:
