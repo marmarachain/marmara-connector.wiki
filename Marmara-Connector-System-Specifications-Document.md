@@ -39,6 +39,7 @@ OS: Operating System
 * The user should be able to see(read) all his/her contacts from the list and able to update them. 
 * The user should be able to delete a contact from the list. 
 * The contacts should be stored in a file even when the user shuts down the GUI application.
+* The user should be able to see the name of the person he/she added to the contacts list while making credit loop transactions wherever applicable.
 
 #### Business Rules/Constraints/Assumptions (Contacts Definition)
 * In the contacts page; the name, wallet address and pubkey fields must be required fields and cannot be left blank.
