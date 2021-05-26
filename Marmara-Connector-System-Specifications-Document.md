@@ -1,7 +1,10 @@
 # Marmara Connector System Specifications Document
 
 ## Abbreviations
+
 OS: Operating System
+MBC: Marmara Blockchain
+UI: User Interface
 
 ## Non-Functional System Requirements
 * The software is a desktop based GUI application that has distributions for Windows and Linux OS.
@@ -17,8 +20,6 @@ OS: Operating System
 * The remote platform is Linux based OS.
 * The desktop application is used to handle Marmara Credit loop operations as well as wallet operations.
 *  
-
-
 #### Server Definition
   
 * The user should be able to create a server record having fields of server name, server user name, ip address and server password.
@@ -45,6 +46,33 @@ OS: Operating System
 * In the contacts page; the name, wallet address and pubkey fields must be required fields and cannot be left blank.
 * In case the user updates any of the contacts’ fields, a message should be popped to warn the user if he/she is sure of the relevant update.
 * In case the user wishes to delete a contact, a message should be popped to warn the user if he/she is sure of the deletion.
+
+
+#### Installing MBC
+* The program needs to check if MBC is installed. 
+* The user should be able to install MBC to the platform (local or remote) if it doesn’t exist.
+* In case MBC is installed beforehand, the user may be asked to provide a path to the src folder. 
+* During installation, a bootstrap option needs to be provided for downloading bootstrap along with information box displaying the relevant info (Bootstrapping is not recommended).
+* During the installation, the user needs to be informed about the process and the progress. (Indexing progress etc.) 
+
+#### Wallet
+* The UI should implement two methods for creating a wallet: The user should be able to create a wallet address from his/her own seeds or through the use of getnewaddress command in the UI. In either ways, the UI should display info for keeping private key in safe place.
+* The user should be able to create a pubkey from the UI (launch MBC with normal launch parameters and execute getnewaddress and validateaddress commands). The errors produced at the backend should be made available to the user at the UI. 
+* The UI should enable inputting 12 seed words to create private key from one’s own seeds (convertpassphrase). Warning should be displayed such that the user doesn’t include special characters in those words. The UI should return the agamapassphrase, address, pubkey and wif.
+* The user should be able to add a private key to the wallet (importprivkey). The resulting wallet address and the pubkey (after validateaddress command) should be displayed to the user. 
+* The user should be able to reveal the corresponding private key of an indicated address (dumpprivkey) from the UI.
+
+#### Setting pubkey and Running/Stopping MBC
+* The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user.
+* The user should be able to stop the MBC node. An information could be displayed to the user informing him/her.
+
+#### Staking/Mining Mode in MBC
+* There are two modes of the MBC node, namely staking and mining.
+* The UI should display the current mode of the node (getgenerate).
+* The user should be able to change the mode of the MBC node.
+* If the user wishes to change the mode of the node to staking, an information could be displayed that warns the user that there should be an activated amount in the wallet for staking. 
+* If the user wishes to change the mode of the node to mining, the UI should ask the user to input the  number of cores to be used for mining. There should be an option to choose the max number of threads.
+
 
 ## Use Case Scenarios
 
