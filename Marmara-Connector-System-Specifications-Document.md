@@ -3,7 +3,9 @@
 ## Abbreviations
 
 OS: Operating System
+
 MBC: Marmara Blockchain
+
 UI: User Interface
 
 ## Non-Functional System Requirements
@@ -69,6 +71,16 @@ UI: User Interface
 #### Business Rules/Constraints/Assumptions (Setting pubkey and Running/Stopping MBC)
 * The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.) 
 
+#### Activating and Deactivating Coins
+* The user should be able to activate and deactivate coins from the UI.
+
+
+#### Sending Coins to an Address
+* The user should be able to send coins directly to an address by inputting the address.
+
+#### Business Rules/Constraints/Assumptions (Sending Coins to an Address)
+* A warning may be provided such that the user doesn't send coins to an **Activated Address**. The user should be noted that this action burns coins.
+* The user may be informed that a transaction fee is deducted for the transaction being made from one's **Normal Amount**.
 
 #### Staking/Mining Mode in MBC
 * There are two modes of the MBC node, namely staking and mining.
