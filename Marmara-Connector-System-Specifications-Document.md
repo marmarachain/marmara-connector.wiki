@@ -72,7 +72,7 @@ UI: User Interface
 * The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.) 
 
 #### Activating and Deactivating Coins
-* The user should be able to activate and deactivate coins from the UI.
+* The user should be able to activate and deactivate coins from the UI. The user should be asked for a confirmation of the relevant operation. 
 
 
 #### Sending Coins to an Address
