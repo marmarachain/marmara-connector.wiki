@@ -66,6 +66,10 @@ UI: User Interface
 * The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user.
 * The user should be able to stop the MBC node. An information could be displayed to the user informing him/her.
 
+#### Business Rules/Constraints/Assumptions (Setting pubkey and Running/Stopping MBC)
+* The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.) 
+
+
 #### Staking/Mining Mode in MBC
 * There are two modes of the MBC node, namely staking and mining.
 * The UI should display the current mode of the node (getgenerate).
