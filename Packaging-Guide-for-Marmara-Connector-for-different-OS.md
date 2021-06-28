@@ -78,6 +78,7 @@ Open the command prompt with admin privileges and clone the repository to a desi
 Check the branch and make sure the branch is set to `master`:
 
 `git branch`
+`git checkout master`
 
 Check the python version:
 
@@ -111,6 +112,7 @@ To run the basic PyQt application from source, execute the following command:
 `fbs run`
 
 Use the following command to turn the app's source code into a standalone executable:
+
 `fbs freeze`
 
 This creates the folder `target/`. You can copy this directory to any other computer (with the same OS as yours) and run the app there.
