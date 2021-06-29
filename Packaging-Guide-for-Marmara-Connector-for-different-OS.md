@@ -24,14 +24,14 @@ git clone https://github.com/marmarachain/marmara-connector.git
 cd marmara-connector
 git checkout master
 ``` 
-Check the python version. The free version of fbs only supports Python 3.5 and 3.6. So, make sure to switch to python 3.6 for fbs packaging.
+Check the python3 version. The free version of fbs only supports Python 3.5 and 3.6. So, make sure to switch to python 3.6 for fbs packaging.
 
-`python --version`
+`python3 --version`
 
 Create a virtual environment in the current directory with python3.6:
 
 ```sh
-python36 -m venv venv
+python3 -m venv venv
 ``` 
 Activate the virtual environment:
 ```sh
@@ -64,6 +64,16 @@ To create an installer on Linux, the following command is used:
 `fbs installer`
 
 However, the installer command requires that you have [fpm](https://github.com/jordansissel/fpm). One can follow these instructions in [here](https://fpm.readthedocs.io/en/latest/installing.html) to install it and use the installer command to create the `.deb` executable file.
+To install fpm:
+```
+sudo apt-get install ruby ruby-dev rubygems build-essential
+gem install --no-document fpm
+```
+To make sure fpm is installed correctly, try running the following command:
+
+`fpm --version`
+
+Now, running the `fbs installer` command would create the `.deb` executable Linux installer.
 
 ### Guidelines for Windows Packaging
 Install the following tools required to build dependencies:
