@@ -67,11 +67,13 @@ UI: User Interface
 #### Setting pubkey and Running/Stopping MBC
 * The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user.
 * The user should be provided with an option to start the chain with reindexing.
+* The user should be able to start the MBC node with a rescan option.
 * The user should be able to stop the MBC node. An information could be displayed to the user informing him/her.
 
 #### Business Rules/Constraints/Assumptions (Setting pubkey and Running/Stopping MBC)
 * The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.)
 * Reindexing option should be defaulted to False. 
+* Rescanning option should be defaulted to False.
 
 #### Activating and Deactivating Coins
 * The user should be able to activate and deactivate coins from the UI. The user should be asked for a confirmation of the relevant operation. 
