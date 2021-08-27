@@ -52,6 +52,15 @@ python3 mainApp.py
 Install the following tools required to build dependencies:
 - git python3 python3-pip python3-venv
 
+To install QT5 Designer:
+
+Install the latest version of "pyqt5-tools" using:
+
+```sh
+ pip install pyqt5-tools --pre
+```
+The "designer.exe" will be installed in ```...Lib\site-packages\qt5_applications\Qt\bin```.
+
 Clone the repository to a desired location on the local machine:
 
 ```sh
