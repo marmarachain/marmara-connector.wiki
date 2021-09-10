@@ -28,12 +28,14 @@ UI: User Interface
 * The fields server name, server user name and ip address saved by the user should be stored in a file readable, writable by the application. The password must not be stored. 
 * The user should be able to see (read) all his/her server details from the list and able to update them. 
 * The user should be able to delete a server from the list. 
-* The server details should be stored in a file even when the user shuts down the GUI application.
+
 
 #### Business Rules/Constraints/Assumptions (Server Definition)
 * In the server page; the server name, server user name, ip address and server password must be required fields and any of them cannot be left blank.
 * In case the user wishes to update any of the saved server fields, a message should be popped to warn the user if he/she is sure of the relevant update.
 * In case the user wishes to delete a server, a message should be popped to warn the user if he/she is sure of the deletion.
+* The server details should be stored in a file even when the user shuts down the GUI application.
+* The data directory that contains the server details should stay even if the application is uninstalled or upgraded in the respective host.
 
 #### Contacts Definition
 
