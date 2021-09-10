@@ -16,3 +16,4 @@ Welcome to the marmara-connector wiki!
   * [Packaging Guide for Marmara Connector for different OS](Packaging-Guide-for-Marmara-Connector-for-different-OS)
 * [License](License-Details)
 * [Important Notice](Important-Notice-to-Users)
+* [Issue Reporting](Important-Notice-to-Users)
