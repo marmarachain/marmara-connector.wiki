@@ -2,12 +2,18 @@
 
 Please report your issues with format given below by submitting them in [here](https://github.com/marmarachain/marmara-connector/issues).
 
-**Impacted versions:**
+**Impacted versions:** .....
 
 **Steps to reproduce:**
 
-**Current behavior: **
+....
 
-**Expected behavior: **
+**Current behavior:**
 
-**Video/Screenshot link (optional): None.**
+.....
+
+**Expected behavior:**
+
+....
+
+**Video/Screenshot link (optional):**
