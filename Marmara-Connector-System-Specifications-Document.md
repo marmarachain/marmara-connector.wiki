@@ -21,7 +21,17 @@ UI: User Interface
 * The local platform is either Linux, Windows or MacOS based OS.
 * The remote platform is Linux based OS.
 * The desktop application is used to handle Marmara Credit loop operations as well as wallet operations.
-*  
+
+
+### General constraints/rules
+
+* Block heights that represent maturity block must be converted to datetime data and vice versa.
+* For the datetime fields, the earliest date should not be before the commencement of the MBC. The latest datetime should not be further than current datetime.
+* For datetime fields, a calender view should be presented in the ui for easy selection of date.
+* Every word on the ui must be translatable except for the messages directly received from the MBC.
+* Actions and calls made to the MBC and received from the MBC must be logged to a log file wherever applicable and should be reachable by the user.
+
+ 
 #### Server Definition
   
 * The user should be able to create a server record having fields of server name, server user name, ip address and server password.
@@ -71,6 +81,8 @@ UI: User Interface
 * The user should be provided with an option to start the chain with reindexing.
 * The user should be able to start the MBC node with a rescan option.
 * The user should be able to stop the MBC node. An information could be displayed to the user informing him/her.
+* The user should be able to see and refresh his/her node's Marmarachain status, sync status, current difficult, current block height, longest chain, connections and the latest refresh time from the interface. 
+* The user should be able to see the pubkey and wallet balances (the normal amount, the activated amount, total normal amount and total activated amount) for his/her node.
 
 #### Business Rules/Constraints/Assumptions (Setting pubkey and Running/Stopping MBC)
 * The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.)
@@ -78,11 +90,13 @@ UI: User Interface
 * Rescanning option should be defaulted to False.
 
 #### Activating and Deactivating Coins
-* The user should be able to activate and deactivate coins from the UI. The user should be asked for a confirmation of the relevant operation. 
+* The user should be able to activate (lock) and deactivate(unlock) coins from the UI. Rule: The user should be asked for a confirmation of the relevant operation. 
 
 
 #### Sending Coins to an Address
 * The user should be able to send coins directly to an address by inputting the address.
+* The user should be able to send coins by selecting from his/her contact list.
+* The user should be able to generate the QR Code of his/her own wallet address to make a coin receive request. 
 
 #### Business Rules/Constraints/Assumptions (Sending Coins to an Address)
 * A warning may be provided such that the user doesn't send coins to an **Activated Address**. The user should be noted that this action burns coins.
@@ -95,7 +109,21 @@ UI: User Interface
 * If the user wishes to change the mode of the node to staking, an information could be displayed that warns the user that there should be an activated amount in the wallet for staking. 
 * If the user wishes to change the mode of the node to mining, the UI should ask the user to input the  number of cores to be used for mining. There should be an option to choose the max number of threads.
 
+#### Credit Loops Operations
+
+##### Incoming loop requests
+* The user should be able to review and confirm the incoming credit loop requests  for a given day-time.  Rule: The default could be the last 24 hours. If default is not selected, the user shall be able to select a datetime from the calender.
+* The user should be able to review the credit loop transfer requests
+* The txid, amount, maturity, receiver pubkey fields should be available for reviewing the incoming loops requests as well as loop transfer requests.
+* The user should be asked for confirming the respective transaction. The respective result should be presented in the ui. (txid for confirmation or transaction abort message in case of dismissal).
+
+##### Making Credit loop requests
+
+* The user shall be able to make a loop request by entering the amount, sender pubkey, maturity datetime
+
+#### Transactions and Loop Queries
+
+* The user shall be able to see his/her own transactions (txid) on the explorer site between his/her choice of selected datetime fields.
+
 
 ## Use Case Scenarios
-
-## Business Rules/Constraints/Assumptions
