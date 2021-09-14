@@ -8,6 +8,26 @@ MBC: Marmara Blockchain
 
 UI: User Interface
 
+## Definitions
+
+**Issuer:** The person who first creates a credit in a credit loop. It is the person who forms the first node in the credit loop. The credit may be collateralized 100% or with even zero-collateralization until maturity date of a credit.
+
+**Bearer (Holder):** The last node in a credit loop is always called bearer (holder). When someone transfers a credit in a loop, that node becomes immediately an endorser.
+
+**Endorser:** All other nodes that fall between the issuer, which is the first node in the credit loop, and the last node, and transfer the credit to the next node.
+
+**Maturity:** The time a credit expires. It is measured as blocks in estimation. The block per day is 1440 (60 blocks an hour times 24 hours a day). Suppose a credit is for 100 days, the maturity is 1440x100, i.e. 144,000 blocks.
+
+**Settlement:** When a credit matures, settlement is made to the holder, the last node in a loop. Settlement may be automatic or manual.
+
+**Escrow:** Trust based parties for Protocol 2. If EscrowOn is false, then 100% collateralization is used and settlement is automatic. There is no need for escrows in protocol 1 which works as complete trustless version.
+
+**Avalist:** Avalists support issuer or endorsers with MCL as additional colletarization and can earn with 3x staking with those support. In case of non-redemption, their funds are utilized. Avalists are available only in Protocol 2. The parameter avalcount is always zero for protocol 1.
+
+**BlockageAmount:** This is a term for protocol 2. An issuer may be asked to put some collateralization by a holder. In that case, the issuer gets benefit of 3x staking in protocol 2.
+
+**Dispute Expiry:** It is grace period for solving non-redemption problem in credit loops in protocol 2. An issuer may have this time as blocks when creating a credit under protocol 2 without or insufficient collateralization. Before this period expires, an escrow should do all actions according to aggrement with the issuer to solve non-redemption. Otherwise, the escrow is penalized in the system.
+
 ## Non-Functional System Requirements
 * The software is a desktop based GUI application that has distributions for Windows and Linux OS.
 * The software is developed in Python using PyQt library as well as Qt Designer for GUI design.
@@ -25,11 +45,13 @@ UI: User Interface
 
 ### General constraints/rules
 
+* The users described in this document may be the holder, the issuer or the endorser unless it is explicitly described. 
 * Block heights that represent maturity block must be converted to datetime data and vice versa.
 * For the datetime fields, the earliest date should not be before the commencement of the MBC. The latest datetime should not be further than current datetime.
 * For datetime fields, a calender view should be presented in the ui for easy selection of date.
 * Every word on the ui must be translatable except for the messages directly received from the MBC.
 * Actions and calls made to the MBC and received from the MBC must be logged to a log file wherever applicable and should be reachable by the user.
+
 
  
 #### Server Definition
@@ -77,10 +99,13 @@ UI: User Interface
 * The user should be able to reveal the corresponding private key of an indicated address (dumpprivkey) from the UI.
 
 #### Setting pubkey and Running/Stopping MBC
-* The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user.
+* The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user. 
 * The user should be provided with an option to start the chain with reindexing.
 * The user should be able to start the MBC node with a rescan option.
 * The user should be able to stop the MBC node. An information could be displayed to the user informing him/her.
+
+#### Reaching Details about Node and Wallet in MBC
+
 * The user should be able to see and refresh his/her node's Marmarachain status, sync status, current difficult, current block height, longest chain, connections and the latest refresh time from the interface. 
 * The user should be able to see the pubkey and wallet balances (the normal amount, the activated amount, total normal amount and total activated amount) for his/her node.
 
@@ -112,18 +137,21 @@ UI: User Interface
 #### Credit Loops Operations
 
 ##### Incoming loop requests
-* The user should be able to review and confirm the incoming credit loop requests  for a given day-time.  Rule: The default could be the last 24 hours. If default is not selected, the user shall be able to select a datetime from the calender.
-* The user should be able to review the credit loop transfer requests
+* The user should be able to review and confirm the incoming credit loop requests for a given day-time.  Rule: The default could be the last 24 hours. If default is not selected, the user shall be able to select a datetime from the calender.
+* The user should be able to review the credit loop transfer requests.
 * The txid, amount, maturity, receiver pubkey fields should be available for reviewing the incoming loops requests as well as loop transfer requests.
 * The user should be asked for confirming the respective transaction. The respective result should be presented in the ui. (txid for confirmation or transaction abort message in case of dismissal).
 
 ##### Making Credit loop requests
 
-* The user shall be able to make a loop request by entering the amount, sender pubkey, maturity datetime
+* The holder (the one selling the product/service) should be able to request for a credit from the issuer (the one paying the product/service) by entering the amount, sender pubkey, maturity in datetime. The holder shall be able to select the sender pubkey (issuer's pubkey) from his/her list of contacts or insert the pubkey manually.
+* A confirmation message should be returned to the holder for confirming the credit loop. The resulting txid should be returned to the holder in case he/she approves the transaction. Otherwise, a message needs to be displayed for the transaction that has been aborted.
+
 
 #### Transactions and Loop Queries
 
 * The user shall be able to see his/her own transactions (txid) on the explorer site between his/her choice of selected datetime fields.
+* The user should be able query the whole MBC for the active loops he/she has and view the loop address, amount in that loop address, amount in active loops, amount in closed loops, number of pending and number of closed loops. 
 
 
 ## Use Case Scenarios
