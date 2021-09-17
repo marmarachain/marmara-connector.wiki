@@ -1,4 +1,4 @@
-# Marmara Connector System Specifications Document
+# Marmara Connector Software Specifications Document
 
 ## Abbreviations
 
@@ -29,7 +29,7 @@ UI: User Interface
 **Dispute Expiry:** It is grace period for solving non-redemption problem in credit loops in protocol 2. An issuer may have this time as blocks when creating a credit under protocol 2 without or insufficient collateralization. Before this period expires, an escrow should do all actions according to aggrement with the issuer to solve non-redemption. Otherwise, the escrow is penalized in the system.
 
 ## Non-Functional System Requirements
-* The software is a desktop based GUI application that has distributions for Windows and Linux OS.
+* This software is a desktop based GUI application that has distributions for Windows and Linux OS. 
 * The software is developed in Python using PyQt library as well as Qt Designer for GUI design.
 * Bugs, new features, improvements are handled through github issues on Marmara Connector github page.
 * Distribution packages are provided under Releases page with details.
@@ -37,11 +37,23 @@ UI: User Interface
 * Contributions to the code base are welcomed through pull requests.
 
 ## Functional System Requirements
+* The software is based on Marmara Protocol 1.
 * Marmara Connector enables connection to Marmara blockchain running on a local or remote machine/platform.
 * The local platform is either Linux, Windows or MacOS based OS.
 * The remote platform is Linux based OS.
 * The desktop application is used to handle Marmara Credit loop operations as well as wallet operations.
 
+The following parameters are to be handled in the following way at the code base as per decided in Marmara Protocol 1.
+
+* autosettlement: AutoSettlement is set to true due to 100% collateralization in Protocol 1.
+
+* autoinsurance: Autoinsurance is set to true due to 100% collateralization in Protocol 1.
+
+* disputeexpires: Dispute expiry is set to 0 due to 100 collateralization in Protocol 1.
+
+* EscrowOn: EscrowOn is set to false due to 100% collateralization in Protocol 1.
+
+* BlockageAmount: Blockage amount is set to 0 due to 100 collateralization in Protocol 1.
 
 ### General constraints/rules
 
@@ -92,11 +104,11 @@ UI: User Interface
 * During the installation, the user needs to be informed about the process and the progress. (Indexing progress etc.) 
 
 #### Wallet
-* The UI should implement two methods for creating a wallet: The user should be able to create a wallet address from his/her own seeds or through the use of getnewaddress command in the UI. In either ways, the UI should display info for keeping private key in safe place.
+* The UI should implement two methods for creating a wallet: The user should be able to create a wallet address from his/her own seeds or through the use of getnewaddress command in the UI.
 * The user should be able to create a pubkey from the UI (launch MBC with normal launch parameters and execute getnewaddress and validateaddress commands). The errors produced at the backend should be made available to the user at the UI. 
 * The UI should enable inputting 12 seed words to create private key from one’s own seeds (convertpassphrase). Warning should be displayed such that the user doesn’t include special characters in those words. The UI should return the agamapassphrase, address, pubkey and wif.
 * The user should be able to add a private key to the wallet (importprivkey). The resulting wallet address and the pubkey (after validateaddress command) should be displayed to the user. 
-* The user should be able to reveal the corresponding private key of an indicated address (dumpprivkey) from the UI.
+* The user should be able to reveal the private key corresponding to an address in his/her wallet. 
 
 #### Setting pubkey and Running/Stopping MBC
 * The user should be able to run the MBC node with a specific pubkey. From a list of wallet addresses and pubkeys belonging to the user, the user should be able to set a pubkey and start the MBC with it. Once the MBC node is started with a selected pubkey, an information could be displayed to the user. 
@@ -108,6 +120,7 @@ UI: User Interface
 
 * The user should be able to see and refresh his/her node's Marmarachain status, sync status, current difficult, current block height, longest chain, connections and the latest refresh time from the interface. 
 * The user should be able to see the pubkey and wallet balances (the normal amount, the activated amount, total normal amount and total activated amount) for his/her node.
+* The user should be able to see the total normal amount and total activated amount available in his/her wallet.
 
 #### Business Rules/Constraints/Assumptions (Setting pubkey and Running/Stopping MBC)
 * The UI should not allow setting a pubkey that is short in character length. (The software should not create a means for the user to set a wrong pubkey while starting the MBC.)
@@ -152,6 +165,6 @@ UI: User Interface
 
 * The user shall be able to see his/her own transactions (txid) on the explorer site between his/her choice of selected datetime fields.
 * The user should be able query the whole MBC for the active loops he/she has and view the loop address, amount in that loop address, amount in active loops, amount in closed loops, number of pending and number of closed loops. 
-
+* The user should be able to query a txid to display the details of a credit loop between the issuer and the holder (the amount with currency, the batonid, the maturity datetime, the issuer pubkey).
 
 ## Use Case Scenarios
