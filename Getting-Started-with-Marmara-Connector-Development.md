@@ -38,7 +38,7 @@ To work with a virtual environment on the project, issue the following commands 
 ```sh
 python3 -m venv venv
 source venv/bin/activate
-pip install pip==21.0.1
+pip install pip==21.1.2
 pip install -r requirement
 ```
 
