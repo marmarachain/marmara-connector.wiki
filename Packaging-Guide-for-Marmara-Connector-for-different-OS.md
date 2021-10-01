@@ -44,9 +44,9 @@ sudo apt-get install qttools5-dev-tools
 sudo apt-get install python3-pyqt5
 sudo apt-get install pyqt5-dev-tools
 pip install wheel
-pip install pip==21.0.1
-pip3 install pyqt5==5.9.2
-pip install -r requirement
+pip install pip==21.2.4
+pip3 install pyqt5==5.15.4
+pip install -r requirements
 ```
 
 To run the basic PyQt application from source, execute the following command:
@@ -88,6 +88,7 @@ Open the command prompt with admin privileges and clone the repository to a desi
 Check the branch and make sure the branch is set to `master`:
 
 `git branch`
+
 `git checkout master`
 
 Check the python version:
@@ -113,9 +114,9 @@ Install the following libraries:
 pip install wheel
 pip install PyQt5
 pip install pyqt5-tools
-pip3 install pyqt5==5.9.2
-pip install pip==21.0.1
-pip install -r requirement
+pip install pip==21.2.4
+pip3 install pyqt5==5.15.4
+pip install -r requirements
 ```
 To run the basic PyQt application from source, execute the following command:
 
