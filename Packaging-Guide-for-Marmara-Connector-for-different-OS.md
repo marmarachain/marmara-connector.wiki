@@ -111,6 +111,7 @@ Continue the following steps while the virtual environment is active:
 
 Install the following libraries:
 ```sh
+python -m pip install pywin32
 pip install wheel
 pip install PyQt5
 pip install pyqt5-tools
