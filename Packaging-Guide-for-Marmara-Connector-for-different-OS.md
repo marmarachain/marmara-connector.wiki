@@ -116,7 +116,7 @@ python -m pip install pywin32
 pip install wheel
 pip install PyQt5
 pip install pyqt5-tools
-pip install pip==21.2.4
+pip install pip==21.3.1
 pip3 install pyqt5==5.15.4
 pip install -r requirements
 ```
